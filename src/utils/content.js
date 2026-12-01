@@ -4,7 +4,7 @@ export const profile = {
   photo: '/profile.jpg',
   cbaLogo: '/cba-logo.png',
   github: import.meta.env.VITE_GITHUB_USERNAME ?? 'josuejurado017-arch',
-  linkedin: import.meta.env.VITE_LINKEDIN_URL ?? 'https://www.linkedin.com/in/josue-jurado-a44036402/',
+  linkedin: import.meta.env.VITE_LINKEDIN_URL ?? 'https://www.linkedin.com/in/edgar-josue-jurado-a44036402',
   email: import.meta.env.VITE_CONTACT_EMAIL ?? 'josuejurado017@gmail.com',
   whatsapp: (import.meta.env.VITE_WHATSAPP_NUMBER ?? '59175143758').replace(/\D/g, ''),
   cv: import.meta.env.VITE_CV_URL ?? '/cv-josue-jurado.pdf',
