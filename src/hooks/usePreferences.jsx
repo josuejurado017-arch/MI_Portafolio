@@ -11,7 +11,8 @@ export function PreferencesProvider({ children }) {
   useEffect(() => {
     document.documentElement.lang = language;
     document.documentElement.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#080b12' : '#f6f8fc';
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) themeMeta.content = theme === 'dark' ? '#080b12' : '#f6f8fc';
     try { localStorage.setItem('portfolio_lang', language); localStorage.setItem('theme', theme); } catch { /* Private browsing can restrict storage. */ }
   }, [language, theme]);
   const t = (es, en) => language === 'es' ? es : en;

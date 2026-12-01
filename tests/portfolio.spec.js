@@ -50,10 +50,19 @@ test('validates contact fields and prepares email delivery when submitted', asyn
   await expect(page.locator('.field-error')).toHaveCount(0);
 });
 
-test('handles unknown routes and mobile navigation', async ({ page }, testInfo) => {
-  await page.goto('/ruta-inexistente');
-  await expect(page.getByText('404', { exact: true })).toBeVisible();
-  await page.getByRole('link', { name: 'Back home' }).click();
+test('redirects fallback, language, and query routes to Home without soft 404', async ({ page }, testInfo) => {
+  for (const path of ['/?m=1&utm_source=google', '/index.html', '/ruta-inexistente', '/proyectos/inexistente']) {
+    await page.goto(path);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText('Turning ideas');
+    await expect(page.getByText('This page has no code yet.')).toHaveCount(0);
+  }
+  await page.goto('/es');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'es');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Transformo ideas');
+  await page.goto('/en');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Turning ideas');
+
   if (testInfo.project.name === 'mobile') {
     await page.getByRole('button', { name: 'Open menu' }).click();
     await page.getByRole('navigation').getByRole('link', { name: 'Stack', exact: true }).click();
