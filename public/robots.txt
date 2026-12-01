@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://josue-jurado.vercel.app/sitemap.xml

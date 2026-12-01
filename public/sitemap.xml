@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://josue-jurado.vercel.app/</loc>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/citiwide</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/remime</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/crm-cba</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/inventario</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/cba-sing</loc>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://josue-jurado.vercel.app/proyectos/vitiscan</loc>
+    <priority>0.8</priority>
+  </url>
+</urlset>
